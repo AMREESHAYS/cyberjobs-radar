@@ -1,13 +1,13 @@
 {
   "adzuna": {
     "errored": false,
-    "last_count": 39,
+    "last_count": 36,
     "last_ok": "adzuna",
     "quiet_runs": 0
   },
   "arbeitnow": {
     "errored": false,
-    "last_count": 13,
+    "last_count": 32,
     "last_ok": "arbeitnow",
     "quiet_runs": 0
   },
@@ -19,7 +19,7 @@
   },
   "cryptojobslist": {
     "errored": false,
-    "last_count": 11,
+    "last_count": 10,
     "last_ok": "cryptojobslist",
     "quiet_runs": 0
   },
@@ -30,26 +30,26 @@
     "quiet_runs": 0
   },
   "denmark": {
-    "errored": false,
-    "last_count": 6,
+    "errored": true,
+    "last_count": null,
     "last_ok": "denmark",
-    "quiet_runs": 0
+    "quiet_runs": 1
   },
   "finland": {
-    "errored": false,
-    "last_count": 20,
+    "errored": true,
+    "last_count": null,
     "last_ok": "finland",
-    "quiet_runs": 0
+    "quiet_runs": 1
   },
   "greenhouse": {
     "errored": false,
     "last_count": 0,
     "last_ok": "greenhouse",
-    "quiet_runs": 125
+    "quiet_runs": 126
   },
   "himalayas": {
     "errored": false,
-    "last_count": 2,
+    "last_count": 1,
     "last_ok": "himalayas",
     "quiet_runs": 0
   },
@@ -72,20 +72,20 @@
     "quiet_runs": 0
   },
   "norway": {
-    "errored": false,
-    "last_count": 4,
+    "errored": true,
+    "last_count": null,
     "last_ok": "norway",
-    "quiet_runs": 0
+    "quiet_runs": 1
   },
   "recruitee": {
     "errored": true,
     "last_count": null,
     "last_ok": "recruitee",
-    "quiet_runs": 138
+    "quiet_runs": 139
   },
   "remoteok": {
     "errored": false,
-    "last_count": 22,
+    "last_count": 19,
     "last_ok": "remoteok",
     "quiet_runs": 0
   },
@@ -103,7 +103,7 @@
   },
   "workable": {
     "errored": false,
-    "last_count": 117,
+    "last_count": 118,
     "last_ok": "workable",
     "quiet_runs": 0
   }
