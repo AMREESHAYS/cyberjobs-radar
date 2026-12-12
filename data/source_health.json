@@ -1,13 +1,13 @@
 {
   "adzuna": {
     "errored": false,
-    "last_count": 34,
+    "last_count": 32,
     "last_ok": "adzuna",
     "quiet_runs": 0
   },
   "arbeitnow": {
     "errored": false,
-    "last_count": 14,
+    "last_count": 20,
     "last_ok": "arbeitnow",
     "quiet_runs": 0
   },
@@ -45,17 +45,17 @@
     "errored": false,
     "last_count": 0,
     "last_ok": "greenhouse",
-    "quiet_runs": 129
+    "quiet_runs": 130
   },
   "himalayas": {
     "errored": false,
-    "last_count": 4,
+    "last_count": 2,
     "last_ok": "himalayas",
     "quiet_runs": 0
   },
   "jobicy": {
     "errored": false,
-    "last_count": 24,
+    "last_count": 20,
     "last_ok": "jobicy",
     "quiet_runs": 0
   },
@@ -81,11 +81,11 @@
     "errored": true,
     "last_count": null,
     "last_ok": "recruitee",
-    "quiet_runs": 142
+    "quiet_runs": 143
   },
   "remoteok": {
     "errored": false,
-    "last_count": 18,
+    "last_count": 15,
     "last_ok": "remoteok",
     "quiet_runs": 0
   },
@@ -103,7 +103,7 @@
   },
   "workable": {
     "errored": false,
-    "last_count": 123,
+    "last_count": 121,
     "last_ok": "workable",
     "quiet_runs": 0
   }
