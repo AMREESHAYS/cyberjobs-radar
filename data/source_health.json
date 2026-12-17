@@ -1,13 +1,13 @@
 {
   "adzuna": {
     "errored": false,
-    "last_count": 45,
+    "last_count": 43,
     "last_ok": "adzuna",
     "quiet_runs": 0
   },
   "arbeitnow": {
     "errored": false,
-    "last_count": 19,
+    "last_count": 23,
     "last_ok": "arbeitnow",
     "quiet_runs": 0
   },
@@ -19,7 +19,7 @@
   },
   "cryptojobslist": {
     "errored": false,
-    "last_count": 9,
+    "last_count": 8,
     "last_ok": "cryptojobslist",
     "quiet_runs": 0
   },
@@ -30,16 +30,16 @@
     "quiet_runs": 0
   },
   "denmark": {
-    "errored": true,
-    "last_count": null,
+    "errored": false,
+    "last_count": 6,
     "last_ok": "denmark",
-    "quiet_runs": 1
+    "quiet_runs": 0
   },
   "finland": {
-    "errored": true,
-    "last_count": null,
+    "errored": false,
+    "last_count": 18,
     "last_ok": "finland",
-    "quiet_runs": 1
+    "quiet_runs": 0
   },
   "greenhouse": {
     "errored": false,
@@ -49,13 +49,13 @@
   },
   "himalayas": {
     "errored": false,
-    "last_count": 0,
+    "last_count": 2,
     "last_ok": "himalayas",
-    "quiet_runs": 1
+    "quiet_runs": 0
   },
   "jobicy": {
     "errored": false,
-    "last_count": 20,
+    "last_count": 27,
     "last_ok": "jobicy",
     "quiet_runs": 0
   },
@@ -66,26 +66,26 @@
     "quiet_runs": 0
   },
   "lever": {
-    "errored": true,
-    "last_count": null,
+    "errored": false,
+    "last_count": 2,
     "last_ok": "lever",
-    "quiet_runs": 1
+    "quiet_runs": 0
   },
   "norway": {
-    "errored": true,
-    "last_count": null,
+    "errored": false,
+    "last_count": 20,
     "last_ok": "norway",
-    "quiet_runs": 1
+    "quiet_runs": 0
   },
   "recruitee": {
     "errored": true,
     "last_count": null,
     "last_ok": "recruitee",
-    "quiet_runs": 150
+    "quiet_runs": 151
   },
   "remoteok": {
     "errored": false,
-    "last_count": 9,
+    "last_count": 13,
     "last_ok": "remoteok",
     "quiet_runs": 0
   },
@@ -102,9 +102,9 @@
     "quiet_runs": 0
   },
   "workable": {
-    "errored": false,
-    "last_count": 118,
+    "errored": true,
+    "last_count": null,
     "last_ok": "workable",
-    "quiet_runs": 0
+    "quiet_runs": 1
   }
 }
