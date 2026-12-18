@@ -1,17 +1,17 @@
 {
-  "total": 1645,
-  "new": 10,
-  "scored": 9,
-  "removed": 0,
-  "aged_out": 16,
-  "above_level": 65,
-  "off_topic": 2,
+  "total": 1656,
+  "new": 15,
+  "scored": 10,
+  "removed": 4,
+  "aged_out": 0,
+  "above_level": 68,
+  "off_topic": 0,
   "sources": {
-    "arbeitnow": 14,
-    "jobicy": 24,
-    "remoteok": 13,
+    "arbeitnow": 27,
+    "jobicy": 17,
+    "remoteok": 14,
     "himalayas": 3,
-    "adzuna": 43,
+    "adzuna": 36,
     "workable": null,
     "greenhouse": 1,
     "ashby": 1,
@@ -24,12 +24,12 @@
     "web3career": 79,
     "denmark": 5,
     "finland": 21,
-    "norway": 21
+    "norway": 20
   },
   "quiet_sources": [
     "recruitee",
     "workable"
   ],
   "duplicates": 13,
-  "generated_at": "2026-12-18T01:03:58+00:00"
+  "generated_at": "2026-12-18T07:27:34+00:00"
 }

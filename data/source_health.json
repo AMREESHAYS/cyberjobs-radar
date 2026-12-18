@@ -1,13 +1,13 @@
 {
   "adzuna": {
     "errored": false,
-    "last_count": 43,
+    "last_count": 36,
     "last_ok": "adzuna",
     "quiet_runs": 0
   },
   "arbeitnow": {
     "errored": false,
-    "last_count": 14,
+    "last_count": 27,
     "last_ok": "arbeitnow",
     "quiet_runs": 0
   },
@@ -55,7 +55,7 @@
   },
   "jobicy": {
     "errored": false,
-    "last_count": 24,
+    "last_count": 17,
     "last_ok": "jobicy",
     "quiet_runs": 0
   },
@@ -73,7 +73,7 @@
   },
   "norway": {
     "errored": false,
-    "last_count": 21,
+    "last_count": 20,
     "last_ok": "norway",
     "quiet_runs": 0
   },
@@ -81,11 +81,11 @@
     "errored": true,
     "last_count": null,
     "last_ok": "recruitee",
-    "quiet_runs": 154
+    "quiet_runs": 155
   },
   "remoteok": {
     "errored": false,
-    "last_count": 13,
+    "last_count": 14,
     "last_ok": "remoteok",
     "quiet_runs": 0
   },
@@ -105,6 +105,6 @@
     "errored": true,
     "last_count": null,
     "last_ok": "workable",
-    "quiet_runs": 4
+    "quiet_runs": 5
   }
 }
