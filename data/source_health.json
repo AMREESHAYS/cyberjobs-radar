@@ -1,7 +1,7 @@
 {
   "adzuna": {
     "errored": false,
-    "last_count": 15,
+    "last_count": 26,
     "last_ok": "adzuna",
     "quiet_runs": 0
   },
@@ -30,16 +30,16 @@
     "quiet_runs": 0
   },
   "denmark": {
-    "errored": false,
-    "last_count": 4,
+    "errored": true,
+    "last_count": null,
     "last_ok": "denmark",
-    "quiet_runs": 0
+    "quiet_runs": 1
   },
   "finland": {
-    "errored": false,
-    "last_count": 17,
+    "errored": true,
+    "last_count": null,
     "last_ok": "finland",
-    "quiet_runs": 0
+    "quiet_runs": 1
   },
   "greenhouse": {
     "errored": false,
@@ -49,13 +49,13 @@
   },
   "himalayas": {
     "errored": false,
-    "last_count": 6,
+    "last_count": 3,
     "last_ok": "himalayas",
     "quiet_runs": 0
   },
   "jobicy": {
     "errored": false,
-    "last_count": 24,
+    "last_count": 23,
     "last_ok": "jobicy",
     "quiet_runs": 0
   },
@@ -72,20 +72,20 @@
     "quiet_runs": 0
   },
   "norway": {
-    "errored": false,
-    "last_count": 25,
+    "errored": true,
+    "last_count": null,
     "last_ok": "norway",
-    "quiet_runs": 0
+    "quiet_runs": 1
   },
   "recruitee": {
     "errored": true,
     "last_count": null,
     "last_ok": "recruitee",
-    "quiet_runs": 180
+    "quiet_runs": 181
   },
   "remoteok": {
     "errored": false,
-    "last_count": 24,
+    "last_count": 25,
     "last_ok": "remoteok",
     "quiet_runs": 0
   },
@@ -105,6 +105,6 @@
     "errored": true,
     "last_count": null,
     "last_ok": "workable",
-    "quiet_runs": 30
+    "quiet_runs": 31
   }
 }
