@@ -1,17 +1,17 @@
 {
-  "total": 1734,
-  "new": 2,
-  "scored": 9,
+  "total": 1750,
+  "new": 20,
+  "scored": 10,
   "removed": 4,
-  "aged_out": 15,
-  "above_level": 68,
+  "aged_out": 0,
+  "above_level": 63,
   "off_topic": 1,
   "sources": {
-    "arbeitnow": 23,
+    "arbeitnow": 19,
     "jobicy": 23,
-    "remoteok": 26,
+    "remoteok": 25,
     "himalayas": 0,
-    "adzuna": 27,
+    "adzuna": 31,
     "workable": null,
     "greenhouse": 1,
     "ashby": 1,
@@ -22,15 +22,15 @@
     "cryptovalley": 3,
     "cryptojobslist": 10,
     "web3career": 80,
-    "denmark": null,
+    "denmark": 4,
     "finland": 17,
     "norway": 25
   },
   "quiet_sources": [
-    "denmark",
+    "himalayas",
     "recruitee",
     "workable"
   ],
-  "duplicates": 7,
-  "generated_at": "2026-12-25T03:44:32+00:00"
+  "duplicates": 14,
+  "generated_at": "2026-12-25T11:12:58+00:00"
 }
