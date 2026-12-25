@@ -1,13 +1,13 @@
 {
   "adzuna": {
     "errored": false,
-    "last_count": 15,
+    "last_count": 38,
     "last_ok": "adzuna",
     "quiet_runs": 0
   },
   "arbeitnow": {
     "errored": false,
-    "last_count": 20,
+    "last_count": 18,
     "last_ok": "arbeitnow",
     "quiet_runs": 0
   },
@@ -30,16 +30,16 @@
     "quiet_runs": 0
   },
   "denmark": {
-    "errored": false,
-    "last_count": 4,
+    "errored": true,
+    "last_count": null,
     "last_ok": "denmark",
-    "quiet_runs": 0
+    "quiet_runs": 1
   },
   "finland": {
-    "errored": false,
-    "last_count": 17,
+    "errored": true,
+    "last_count": null,
     "last_ok": "finland",
-    "quiet_runs": 0
+    "quiet_runs": 1
   },
   "greenhouse": {
     "errored": false,
@@ -72,16 +72,16 @@
     "quiet_runs": 0
   },
   "norway": {
-    "errored": false,
-    "last_count": 26,
+    "errored": true,
+    "last_count": null,
     "last_ok": "norway",
-    "quiet_runs": 0
+    "quiet_runs": 1
   },
   "recruitee": {
     "errored": true,
     "last_count": null,
     "last_ok": "recruitee",
-    "quiet_runs": 184
+    "quiet_runs": 185
   },
   "remoteok": {
     "errored": false,
@@ -105,6 +105,6 @@
     "errored": true,
     "last_count": null,
     "last_ok": "workable",
-    "quiet_runs": 34
+    "quiet_runs": 35
   }
 }
