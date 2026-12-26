@@ -7,7 +7,7 @@
   },
   "arbeitnow": {
     "errored": false,
-    "last_count": 18,
+    "last_count": 16,
     "last_ok": "arbeitnow",
     "quiet_runs": 0
   },
@@ -19,7 +19,7 @@
   },
   "cryptojobslist": {
     "errored": false,
-    "last_count": 10,
+    "last_count": 9,
     "last_ok": "cryptojobslist",
     "quiet_runs": 0
   },
@@ -33,13 +33,13 @@
     "errored": true,
     "last_count": null,
     "last_ok": "denmark",
-    "quiet_runs": 1
+    "quiet_runs": 2
   },
   "finland": {
     "errored": true,
     "last_count": null,
     "last_ok": "finland",
-    "quiet_runs": 1
+    "quiet_runs": 2
   },
   "greenhouse": {
     "errored": false,
@@ -49,9 +49,9 @@
   },
   "himalayas": {
     "errored": false,
-    "last_count": 1,
+    "last_count": 0,
     "last_ok": "himalayas",
-    "quiet_runs": 0
+    "quiet_runs": 1
   },
   "jobicy": {
     "errored": false,
@@ -75,17 +75,17 @@
     "errored": true,
     "last_count": null,
     "last_ok": "norway",
-    "quiet_runs": 1
+    "quiet_runs": 2
   },
   "recruitee": {
     "errored": true,
     "last_count": null,
     "last_ok": "recruitee",
-    "quiet_runs": 185
+    "quiet_runs": 186
   },
   "remoteok": {
     "errored": false,
-    "last_count": 24,
+    "last_count": 29,
     "last_ok": "remoteok",
     "quiet_runs": 0
   },
@@ -105,6 +105,6 @@
     "errored": true,
     "last_count": null,
     "last_ok": "workable",
-    "quiet_runs": 35
+    "quiet_runs": 36
   }
 }
