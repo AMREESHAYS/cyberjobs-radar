@@ -1,17 +1,17 @@
 {
-  "total": 1707,
-  "new": 7,
+  "total": 1717,
+  "new": 23,
   "scored": 10,
-  "removed": 1,
-  "aged_out": 36,
-  "above_level": 70,
+  "removed": 13,
+  "aged_out": 0,
+  "above_level": 67,
   "off_topic": 1,
   "sources": {
-    "arbeitnow": 16,
-    "jobicy": 22,
+    "arbeitnow": 15,
+    "jobicy": 21,
     "remoteok": 37,
-    "himalayas": 2,
-    "adzuna": 32,
+    "himalayas": 3,
+    "adzuna": 40,
     "workable": null,
     "greenhouse": 1,
     "ashby": 1,
@@ -30,6 +30,6 @@
     "recruitee",
     "workable"
   ],
-  "duplicates": 18,
-  "generated_at": "2027-01-02T02:18:49+00:00"
+  "duplicates": 22,
+  "generated_at": "2027-01-02T10:57:20+00:00"
 }
